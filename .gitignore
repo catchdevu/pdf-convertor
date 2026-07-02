@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Output directories & files
+*_pages/
+*.pdf
+*.txt
+*.png
+*.jpg
+*.jpeg
